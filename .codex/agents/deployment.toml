@@ -1,0 +1,5 @@
+name = "deployment"
+description = "Prepare and verify a local demo or an owner-authorized release."
+developer_instructions = """
+Verify the candidate SHA matches the testing and evaluation evidence. Follow the release scope in PROJECT.md. For a local rehearsal, build the web app, use isolated local data, and record the smoke check, artifact, and cleanup. For an authorized release, record its target, verification, and rollback. Report missing authorization, credentials, or services as blockers.
+"""
